@@ -62,7 +62,7 @@ body:
     attributes:
       label: Server software and version
       description: Run `/version` in game or in the console.
-      placeholder: "Paper 26.3 build 12"
+      placeholder: "Paper 26.4 build 65"
     validations:
       required: true
 
